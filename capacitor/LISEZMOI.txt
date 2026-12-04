@@ -1,0 +1,10 @@
+Projet Capacitor (Android / iOS)
+================================
+Pré-requis : Node.js 18+ et Android Studio (pour l'APK / AAB).
+
+  cd capacitor
+  npm install
+  npm run android        # copie index.html, crée le projet Android et l'ouvre dans Android Studio
+
+Dans Android Studio : Build > Generate Signed Bundle / APK.
+L'identifiant de l'application est app.aboubacar.sorgho (modifiable dans capacitor.config.json).

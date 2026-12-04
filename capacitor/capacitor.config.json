@@ -1,0 +1,8 @@
+{
+ "appId": "app.aboubacar.sorgho",
+ "appName": "Aboubacar Sorgho",
+ "webDir": "www",
+ "server": {
+  "androidScheme": "https"
+ }
+}
